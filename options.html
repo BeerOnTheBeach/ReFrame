@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReFrame – Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div class="header-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2.5"
+             stroke-linecap="round" stroke-linejoin="round">
+          <path d="M23 4v6h-6"/>
+          <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>
+        </svg>
+      </div>
+      <h1>ReFrame</h1>
+      <p>TYPO3 iframe refresh button settings</p>
+    </header>
+
+    <form id="settings-form" class="card">
+
+      <!-- Button position -->
+      <div class="field">
+        <label class="field-label">Button position</label>
+        <div class="segmented" role="group" aria-label="Button position">
+          <label class="seg-opt">
+            <input type="radio" name="pos" value="left">
+            <span>← Left</span>
+          </label>
+          <label class="seg-opt">
+            <input type="radio" name="pos" value="center">
+            <span>⊙ Center</span>
+          </label>
+          <label class="seg-opt">
+            <input type="radio" name="pos" value="right">
+            <span>Right →</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Offset -->
+      <div class="field">
+        <label class="field-label">Offset <span class="unit">px</span></label>
+        <div class="offset-row">
+          <div class="offset-col">
+            <label class="sub-label" for="offset-x">Horizontal</label>
+            <input type="number" id="offset-x" min="0" max="500" step="1" placeholder="10">
+          </div>
+          <div class="offset-col">
+            <label class="sub-label" for="offset-y">Vertical</label>
+            <input type="number" id="offset-y" min="0" max="500" step="1" placeholder="10">
+          </div>
+        </div>
+        <p class="help">
+          Horizontal: distance from the left / right iframe edge.
+          Vertical: distance from the top edge.
+        </p>
+      </div>
+
+      <!-- Hotkey -->
+      <div class="field">
+        <label class="field-label" for="hotkey">Refresh hotkey</label>
+        <div class="hotkey-row">
+          <input type="text" id="hotkey" placeholder="Click here, then press a key combo…" readonly>
+          <button type="button" id="clear-hotkey" class="btn-ghost" title="Clear hotkey">✕</button>
+        </div>
+        <p class="help">Click the field and press your desired key combination (e.g. Alt+R).</p>
+      </div>
+
+      <!-- Actions -->
+      <div class="actions">
+        <button type="submit" class="btn-primary">Save settings</button>
+        <span id="saved-msg" class="saved-msg" hidden>✓ Saved</span>
+      </div>
+
+    </form>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,56 @@
+/* ── ReFrame button ───────────────────────────────────────────────────────── */
+
+.reframe-btn {
+  /* Layout */
+  position: fixed !important;
+  z-index: 2147483647 !important;
+  width: 34px !important;
+  height: 34px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  /* Look */
+  border-radius: 50% !important;
+  border: 1px solid rgba(0, 0, 0, 0.12) !important;
+  background: rgba(255, 255, 255, 0.88) !important;
+  backdrop-filter: blur(6px) !important;
+  -webkit-backdrop-filter: blur(6px) !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22) !important;
+  color: #333 !important;
+  cursor: pointer !important;
+
+  /* Animation */
+  opacity: 0.55 !important;
+  transition: opacity 0.18s, transform 0.18s, background 0.18s !important;
+}
+
+.reframe-btn:hover {
+  opacity: 1 !important;
+  background: #fff !important;
+  transform: scale(1.12) !important;
+}
+
+.reframe-btn:active {
+  transform: scale(0.93) !important;
+  transition: transform 0.08s !important;
+}
+
+.reframe-btn svg {
+  width: 16px !important;
+  height: 16px !important;
+  display: block !important;
+  pointer-events: none !important;
+}
+
+/* Spin animation while reloading */
+@keyframes reframe-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+.reframe-btn--spinning svg {
+  animation: reframe-spin 0.65s ease-in-out !important;
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <!-- background -->
+  <circle cx="12" cy="12" r="12" fill="#FF8700"/>
+  <!-- refresh-cw (Feather), scaled ~65 % and centred -->
+  <g transform="translate(3.5,4) scale(0.65)"
+     fill="none" stroke="white" stroke-width="3"
+     stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="23 4 23 10 17 10"/>
+    <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>
+  </g>
+</svg>
+
